@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net47</TargetFramework>
+    <AssemblyName>CMP40HX-Toolkit</AssemblyName>
+    <RootNamespace>Cmp40Hx.App</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>AppLogo.ico</ApplicationIcon>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <Description>CMP 40HX Ultimate Toolkit</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Windows Forms is not an implicit reference for SDK-style .NET Framework projects. -->
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Web.Extensions" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="AppLogo.png" LogicalName="Cmp40Hx.App.AppLogo.png" />
+    <EmbeddedResource Include="Benchmarks\compute.py" LogicalName="Cmp40Hx.App.Benchmarks.compute.py" />
+    <EmbeddedResource Include="Benchmarks\integer_compute.py" LogicalName="Cmp40Hx.App.Benchmarks.integer_compute.py" />
+    <Content Include="Benchmarks\compute.py;Benchmarks\integer_compute.py" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Benchmarks\Run-FullBenchmark.ps1" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\cmpunlocker\40HXCheck.exe;..\..\cmpunlocker\40HXInstaller.exe;..\..\cmpunlocker\40HXUninstaller.exe">
+      <Link>cmpunlocker\%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <ProjectReference Include="..\Cmp40Hx.Native\Cmp40Hx.Native.csproj" />
+    <ProjectReference Include="..\Cmp40Hx.Core\Cmp40Hx.Core.csproj" />
+  </ItemGroup>
+
+</Project>

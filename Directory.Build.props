@@ -1,0 +1,22 @@
+<Project>
+	<!-- Shared settings for every project in the solution. -->
+	<PropertyGroup>
+		<!-- C# 7.3 is the highest language version that is fully supported on .NET Framework 4.7/4.8. -->
+		<LangVersion>7.3</LangVersion>
+		<!-- Driver installation uses 64-bit SetupAPI structures: never run as 32-bit. -->
+		<PlatformTarget>x64</PlatformTarget>
+		<Prefer32Bit>false</Prefer32Bit>
+		<Deterministic>true</Deterministic>
+		<DebugType>portable</DebugType>
+
+		<Version>2.0.0-alpha.1</Version>
+		<Product>CMP 40HX Ultimate Toolkit</Product>
+		<Authors>kai-inko</Authors>
+	</PropertyGroup>
+
+	<!-- Build against .NET Framework reference assemblies from NuGet, so the build works
+       without installing any Developer Pack / targeting pack. -->
+	<ItemGroup>
+		<PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="All" />
+	</ItemGroup>
+</Project>

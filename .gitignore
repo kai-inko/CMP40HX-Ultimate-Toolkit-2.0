@@ -1,0 +1,47 @@
+# Build output and IDE state
+bin/
+obj/
+dist/
+.vs/
+*.user
+*.suo
+
+# AI assistant settings, sessions, memory, and generated indexes
+.agent/
+.agents/
+.agent-bak/
+.claude/
+.codex/
+.cursor/
+.gemini/
+.antigravity/
+.pi/
+.aider*
+.continue/
+.roo/
+.cline/
+.windsurf/
+.gitnexus/
+graphify-out/
+.mcp.json
+.mcp/
+
+# AI assistant instruction files (including nested copies)
+AGENTS.md
+AGENTS.override.md
+CLAUDE.md
+CLAUDE.local.md
+GEMINI.md
+PI.md
+.cursorrules
+.cursorignore
+.windsurfrules
+.clinerules
+.roorules
+.github/copilot-instructions.md
+.github/instructions/
+.github/prompts/
+.github/agents/
+
+# Internal AI-assisted task board
+/Dashboard.md

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net47</TargetFramework>
+    <AssemblyName>Cmp40Hx.Native</AssemblyName>
+    <RootNamespace>Cmp40Hx.Native</RootNamespace>
+    <Description>SetupAPI / newdev.dll wrappers used to install a driver INF on CMP 40HX.</Description>
+  </PropertyGroup>
+
+</Project>

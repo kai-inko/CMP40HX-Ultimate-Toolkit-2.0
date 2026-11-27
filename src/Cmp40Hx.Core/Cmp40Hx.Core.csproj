@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net47</TargetFramework>
+    <AssemblyName>Cmp40Hx.Core</AssemblyName>
+    <RootNamespace>Cmp40Hx.Core</RootNamespace>
+    <Description>Logic of the CMP 40HX toolkit without any UI: config, logging, INF parsing, device and profile detection.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- WMI (device and driver detection) and the JSON reader. Both ship with .NET Framework. -->
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web.Extensions" />
+    <!-- Zip fallback in SevenZipExtractor (ZipFile.ExtractToDirectory). -->
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+  </ItemGroup>
+
+</Project>
